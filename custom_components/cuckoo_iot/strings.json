@@ -1,0 +1,78 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Cuckoo IoT",
+        "data": {
+          "username": "Cuckoo account ID",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "Your session expired. Sign in with the same Cuckoo account.",
+        "data": {
+          "username": "Cuckoo account ID",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Check your account ID and password.",
+      "cannot_connect": "Cannot connect to Cuckoo. Try again later."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "wrong_account": "Sign in with the original account.",
+      "reauth_successful": "Signed in again."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "mode": {
+        "name": "Operating mode",
+        "state": {
+          "none": "No active operation",
+          "cooking": "Cooking",
+          "keeping_warm": "Keeping warm"
+        }
+      },
+      "menu": {
+        "name": "Rice menu",
+        "state": {
+          "none": "No menu selected",
+          "rice_00001": "High-pressure white rice",
+          "rice_00002": "White rice high heat",
+          "rice_00003": "White rice super fast",
+          "rice_00004": "Non-pressure white rice",
+          "rice_00005": "Mixed grains",
+          "rice_00006": "Mixed grains high heat",
+          "rice_00007": "Mixed grains super fast",
+          "rice_00008": "Super grains",
+          "rice_00009": "Brown rice",
+          "rice_00010": "Germinated brown rice",
+          "rice_00011": "Konjac rice",
+          "rice_00012": "Vegetable rice",
+          "rice_00013": "White rice for freezing",
+          "rice_00014": "Mixed grains for freezing",
+          "rice_00015": "IoT white rice",
+          "cook_00001": "High-pressure steam"
+        }
+      },
+      "remaining_time": {
+        "name": "Remaining time"
+      },
+      "keep_warm_time": {
+        "name": "Time kept warm"
+      }
+    },
+    "binary_sensor": {
+      "lid": {
+        "name": "Lid"
+      },
+      "online": {
+        "name": "Connection"
+      }
+    }
+  }
+}

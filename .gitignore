@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.Python
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage*
+coverage.xml
+htmlcov/
+
+# Home Assistant dev instance (docker-compose mounts ./config)
+config/
+
+# Secrets and local environment
+.env*
+
+# Capture data: never commit mitmproxy/HAR dumps or logs; they hold tokens,
+# device ids, and MQTT credentials. See docs/capture-handoff.md.
+*.mitm*
+*.har
+*.log
+
+# Local agent/tool state
+.omc/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

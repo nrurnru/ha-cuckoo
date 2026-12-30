@@ -1,0 +1,78 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "쿠쿠 IoT 로그인",
+        "data": {
+          "username": "쿠쿠 계정 아이디",
+          "password": "비밀번호"
+        }
+      },
+      "reauth_confirm": {
+        "title": "다시 로그인",
+        "description": "인증이 만료되었습니다. 기존 쿠쿠 계정으로 다시 로그인하세요.",
+        "data": {
+          "username": "쿠쿠 계정 아이디",
+          "password": "비밀번호"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "아이디와 비밀번호를 확인하세요.",
+      "cannot_connect": "쿠쿠 서버에 연결할 수 없습니다. 잠시 후 다시 시도하세요."
+    },
+    "abort": {
+      "already_configured": "이미 등록된 계정입니다.",
+      "wrong_account": "기존 계정으로 로그인하세요.",
+      "reauth_successful": "재인증에 성공했습니다."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "mode": {
+        "name": "동작 상태",
+        "state": {
+          "none": "동작 없음",
+          "cooking": "취사 중",
+          "keeping_warm": "보온 중"
+        }
+      },
+      "menu": {
+        "name": "취사 메뉴",
+        "state": {
+          "none": "선택된 메뉴 없음",
+          "rice_00001": "고압백미",
+          "rice_00002": "백미 고화력",
+          "rice_00003": "백미 슈퍼쾌속",
+          "rice_00004": "무압백미",
+          "rice_00005": "잡곡",
+          "rice_00006": "잡곡고화력",
+          "rice_00007": "잡곡 슈퍼쾌속",
+          "rice_00008": "슈퍼곡물",
+          "rice_00009": "현미",
+          "rice_00010": "현미발아",
+          "rice_00011": "곤약밥",
+          "rice_00012": "나물밥",
+          "rice_00013": "백미 냉동보관밥",
+          "rice_00014": "잡곡 냉동보관밥",
+          "rice_00015": "IoT백미",
+          "cook_00001": "고압찜"
+        }
+      },
+      "remaining_time": {
+        "name": "남은 시간"
+      },
+      "keep_warm_time": {
+        "name": "보온 경과 시간"
+      }
+    },
+    "binary_sensor": {
+      "lid": {
+        "name": "뚜껑"
+      },
+      "online": {
+        "name": "연결 상태"
+      }
+    }
+  }
+}

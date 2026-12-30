@@ -1,0 +1,6 @@
+# Personal scratch area. Everything dropped in this folder stays local and is
+# never committed, except this file and README.md. Use it for notes, captures
+# you want nearby, draft docs, anything you don't want in the repo history.
+*
+!.gitignore
+!README.md

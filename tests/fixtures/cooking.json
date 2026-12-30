@@ -1,0 +1,10 @@
+{
+  "operation": {
+    "mode": "cooking",
+    "riceMenu": "rice_00006",
+    "menuRemainingTime": {"hour": "0", "minute": "2"},
+    "keepWarmPassTime": {"hour": "0", "minute": "0"}
+  },
+  "sensorValue": {"sensorLid": "close"},
+  "deviceControl": {"deviceStatus": "online"}
+}

@@ -1,0 +1,10 @@
+{
+  "operation": {
+    "mode": "keepingWarm",
+    "riceMenu": "none",
+    "menuRemainingTime": {"hour": "0", "minute": "2"},
+    "keepWarmPassTime": {"hour": "0", "minute": "0"}
+  },
+  "sensorValue": {"sensorLid": "open"},
+  "deviceControl": {"deviceStatus": "online"}
+}

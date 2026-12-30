@@ -1,0 +1,11 @@
+name: ha-cuckoo-dev
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    ports:
+      - "127.0.0.1:18123:8123"
+    volumes:
+      - ./config:/config
+      - ./custom_components:/config/custom_components:ro
+    environment:
+      TZ: Asia/Seoul
